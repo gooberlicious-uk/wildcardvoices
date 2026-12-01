@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Singing and Acting Workshops for Schools in the Midlands | Wildcard Voices</title>
-<meta name="description" content="Singing and acting workshops for schools, drama schools and youth groups across the Midlands, including Christmas assembly workshops. DBS checked.">
+<meta name="description" content="Singing assemblies, singing and drama workshops and Christmas workshops for schools and youth groups in Worcester and the Midlands. From £150. DBS checked.">
 <link rel="canonical" href="https://wildcardvoices.co.uk/schools">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Wildcard Voices">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Singing and Acting Workshops for Schools in the Midlands | Wildcard Voices">
-<meta property="og:description" content="Singing and acting workshops for schools, drama schools and youth groups across the Midlands, including Christmas assembly workshops. DBS checked.">
+<meta property="og:description" content="Singing assemblies, singing and drama workshops and Christmas workshops for schools and youth groups in Worcester and the Midlands. From £150. DBS checked.">
 <meta property="og:url" content="https://wildcardvoices.co.uk/schools">
 <meta property="og:image" content="https://wildcardvoices.co.uk/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -46,7 +46,7 @@
       },
       "image": "https://wildcardvoices.co.uk/images/og-image.jpg",
       "slogan": "Your voice. Our mixtape.",
-      "description": "Worcester’s friendliest, most bonkers music community: a no-audition community choir in Worcester, 1-1 singing lessons across the Midlands and online, and singing and acting workshops for schools.",
+      "description": "Worcester’s friendliest, most bonkers music community: a no-audition community choir in Worcester, 1-1 singing lessons in Worcester, across the Midlands and online, and singing and acting workshops for schools.",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Worcester",
@@ -93,7 +93,7 @@
       "@id": "https://wildcardvoices.co.uk/#website",
       "url": "https://wildcardvoices.co.uk/",
       "name": "Wildcard Voices",
-      "description": "Worcester’s friendliest, most bonkers music community: a no-audition community choir in Worcester, 1-1 singing lessons across the Midlands and online, and singing and acting workshops for schools.",
+      "description": "Worcester’s friendliest, most bonkers music community: a no-audition community choir in Worcester, 1-1 singing lessons in Worcester, across the Midlands and online, and singing and acting workshops for schools.",
       "inLanguage": "en-GB",
       "publisher": {
         "@id": "https://wildcardvoices.co.uk/#organization"
@@ -104,37 +104,100 @@
       "@id": "https://wildcardvoices.co.uk/schools#webpage",
       "url": "https://wildcardvoices.co.uk/schools",
       "name": "Singing and Acting Workshops for Schools in the Midlands | Wildcard Voices",
-      "description": "Singing and acting workshops for schools, drama schools and youth groups across the Midlands, including Christmas assembly workshops. DBS checked.",
+      "description": "Singing assemblies, singing and drama workshops and Christmas workshops for schools and youth groups in Worcester and the Midlands. From £150. DBS checked.",
       "isPartOf": {
         "@id": "https://wildcardvoices.co.uk/#website"
       },
       "about": {
-        "@id": "https://wildcardvoices.co.uk/#organization"
+        "@id": "https://wildcardvoices.co.uk/schools#service"
       },
       "inLanguage": "en-GB"
     },
     {
       "@type": "Service",
       "@id": "https://wildcardvoices.co.uk/schools#service",
-      "name": "Singing and acting workshops for schools",
-      "serviceType": "Singing and acting workshops",
-      "description": "Singing and acting workshops for schools, drama schools and youth groups across the Midlands, led by a DBS-checked professional singing teacher who already works in schools and music schools. Prices depend on group size and length.",
+      "name": "Singing and drama workshops for schools",
+      "serviceType": "Singing and drama workshops",
+      "description": "Singing assemblies, singing and drama workshops and drama workshops for schools, drama schools and youth groups across Worcester and the Midlands, led by Cerys, a DBS-checked professional singer, actor and singing teacher who already works in schools and music schools. Workshops can be shaped around your English and drama curriculum.",
       "provider": {
         "@id": "https://wildcardvoices.co.uk/#organization"
       },
-      "areaServed": {
-        "@type": "Place",
-        "name": "Midlands, England"
-      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Worcester"
+        },
+        {
+          "@type": "Place",
+          "name": "Midlands, England"
+        }
+      ],
       "audience": {
         "@type": "EducationalAudience",
         "educationalRole": "student",
-        "audienceType": "Schools, drama schools and youth groups"
+        "audienceType": "Primary and secondary schools, drama schools and youth groups"
       },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Single session or assembly (up to 1 hour)",
+          "priceSpecification": {
+            "@type": "PriceSpecification",
+            "minPrice": "150",
+            "priceCurrency": "GBP"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Half day (up to 3 sessions)",
+          "price": "325",
+          "priceCurrency": "GBP"
+        },
+        {
+          "@type": "Offer",
+          "name": "Full day (up to 5 sessions)",
+          "price": "475",
+          "priceCurrency": "GBP"
+        },
+        {
+          "@type": "Offer",
+          "name": "Term series of regular visits, per session",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "minPrice": "130",
+            "priceCurrency": "GBP",
+            "unitText": "session"
+          }
+        }
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Workshops",
         "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Singing assemblies",
+              "description": "A joyful, high-energy singing assembly for your whole school or year group, with warm-ups, a song to learn and a chance to perform."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Singing and drama workshops",
+              "description": "Singing and acting in one workshop. Pupils build vocal confidence, explore character and storytelling, and perform together."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Drama workshops",
+              "description": "Hands-on drama workshops focusing on voice, movement, teamwork and confident performance."
+            }
+          },
           {
             "@type": "Offer",
             "itemOffered": {
@@ -186,13 +249,62 @@
     },
     {
       "@type": "FAQPage",
+      "@id": "https://wildcardvoices.co.uk/schools#faq",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "What workshops do you offer?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Perform Like a Pro sessions, half-term singing days, Christmas assembly workshops and sessions for drama schools and youth groups."
+            "text": "Singing assemblies, singing and drama workshops, drama workshops, Perform Like a Pro sessions, half-term singing days, Christmas assembly workshops and sessions for drama schools and youth groups."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you offer singing assemblies for schools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. A singing assembly gets the whole school or a whole year group singing together, with warm-ups, a song to learn and a chance to perform. They work well for Christmas, school events and celebration days."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you run drama workshops for schools?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Drama workshops cover voice, movement, character and storytelling, and can be built around a text or topic your class is studying."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can workshops link to our English and drama curriculum?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. After Christmas, workshops can be shaped around what your pupils are learning in English and drama, such as storytelling, characters, spoken language and performing texts. Tell us the topic and we’ll build a fun session around it that adds to your educational programme."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which age groups do you work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Primary and secondary pupils, drama school students and youth groups. Every session is adapted to the age, ability and confidence of the group."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you travel to our school?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We come to schools, drama schools and youth groups in Worcester, Worcestershire and across the Midlands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long is a workshop?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on your timetable. It could be a short assembly slot, a single lesson or a longer session. Tell us how much time you have and we’ll shape it to fit."
           }
         },
         {
@@ -208,61 +320,39 @@
           "name": "How much do workshops cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Prices depend on group size and length, so get in touch for a quote."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can you tailor a workshop to our group?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Tell us the age group, your goals and how much time you have, and we’ll build it around you."
+            "text": "Single sessions and assemblies start from £150, half days are £325 and full days are £475, with a lower price per session for regular visits across a term. Travel within about 10 miles of Worcester is included. Get in touch for a quote for larger groups or further afield."
           }
         }
-      ],
-      "@id": "https://wildcardvoices.co.uk/schools#faq"
+      ]
     }
   ]
 }
 </script>
 </head>
 <body>
-<div class="top"><a class="brand" href="./" aria-label="Wildcard Voices, home"><img src="images/logo.png" alt="" width="409" height="171"></a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="./">Home</a><a href="choir">Choir</a><a href="lessons">1-1 Lessons</a><a href="schools" aria-current="page">Schools &amp; Workshops</a><a href="about">About</a><a href="contact">Contact</a></nav></div>
+<div class="top"><a class="brand" href="./" aria-label="Wildcard Voices, home"><img src="images/logo.png" alt="" width="409" height="171"></a><button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button><nav id="nav" aria-label="Main"><a href="choir">Choir</a><a href="lessons">1-1 Lessons</a><a href="schools" aria-current="page">Schools &amp; Workshops</a><a href="about">About</a><a class="navcta" href="contact">Contact</a></nav></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="leopard" width="90" height="34" patternUnits="userSpaceOnUse"><rect width="90" height="34" fill="#F2A93B"/><g fill="none" stroke="#3B1A08" stroke-width="5" stroke-linecap="round"><path d="M12 10c6-6 16-2 14 6"/><path d="M52 8c8-4 14 4 10 10"/><path d="M30 28c6 4 14 0 14-6"/><path d="M72 24c6-4 12 2 10 8"/></g><g fill="#3B1A08"><circle cx="42" cy="12" r="2.5"/><circle cx="80" cy="8" r="2.5"/><circle cx="8" cy="26" r="2.5"/><circle cx="62" cy="30" r="2"/></g></pattern></defs><rect width="100%" height="34" fill="url(#leopard)"/></svg>
 <main>
 <div class="page" data-page="schools"><section class="work">
 <div class="wrap">
 <h1 class="pt logo-title">Wildcard Workshops</h1>
-<p class="lead">Singing and acting workshops that get young people belting it out with confidence, led by a professional singing teacher who already works in schools and music schools. Based in the Midlands, we travel to schools, drama schools and youth groups across the region.</p>
+<p class="lead">Singing and drama workshops for schools, drama schools and youth groups across Worcester and the Midlands. Led by Cerys, a professional singer, actor and singing teacher who already works in schools and music schools.</p>
 <ul>
+<li>Singing assemblies</li>
+<li>Singing and drama workshops</li>
+<li>Drama workshops</li>
 <li>Perform Like a Pro: one-off singing and stagecraft sessions</li>
 <li>Half-term singing days</li>
 <li>Christmas assembly workshops</li>
 <li>Sessions for drama schools and youth groups</li>
 </ul>
-<p>Our workshops are about confidence, creativity and having a go without fear of getting it wrong, so every young person feels able to shine.</p>
-<p>DBS checked. Kids’ choir coming soon. Prices depend on group size and length, so get in touch for a quote.</p>
-<h2 class="form-h" id="wf-h">Ask about workshops</h2>
-<form class="cform" action="https://api.web3forms.com/submit" method="POST" aria-labelledby="wf-h">
-<input type="hidden" name="access_key" value="13ad9156-a33c-437a-8c49-a784aaea8050">
-<input type="hidden" name="subject" value="Workshop enquiry">
-<input type="hidden" name="from_name" value="Wildcard Voices website">
-<input type="hidden" name="redirect" value="https://wildcardvoices.co.uk/thanks">
-<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
-<div class="field"><label for="wf-name">Your name</label><input id="wf-name" name="name" type="text" autocomplete="name" required></div>
-<div class="field"><label for="wf-email">Email</label><input id="wf-email" name="email" type="email" autocomplete="email" required></div>
-<div class="field"><label for="wf-org">School or group name</label><input id="wf-org" name="School or group" type="text" autocomplete="organization" required></div>
-<div class="field"><label for="wf-ages">Age group</label><input id="wf-ages" name="Age group" type="text" required></div>
-<div class="field"><label for="wf-pupils">Approximate number of pupils</label><input id="wf-pupils" name="Approximate number of pupils" type="number" min="1" inputmode="numeric" required></div>
-<div class="field"><label for="wf-date">Preferred date <span>(optional)</span></label><input id="wf-date" name="Preferred date" type="text"></div>
-<div class="field"><label for="wf-message">Anything else? <span>(optional)</span></label><textarea id="wf-message" name="message" rows="4"></textarea></div>
-<p class="fnote">We’ll only use your details to reply to your enquiry.</p>
-<button class="btn" type="submit">Send enquiry</button>
-</form>
+<p>Our school workshops are about confidence, creativity and having a go without fear of getting it wrong, so every young person feels able to shine.</p>
+<p>DBS checked. Kids’ choir coming soon. Workshops from £150, and we’re happy to quote for bigger groups.</p>
+<a class="btn" href="#wf-h">Request a quote</a>
 </div>
 </section><section class="xmas-sec"><div class="wrap">
 <h2>Christmas workshops</h2>
-<p class="lead">Bring some festive sparkle to your school or group this December. Choose singing, acting or a bit of both, led by a professional performer who has appeared in A Christmas Carol.</p>
+<p class="lead">Bring some festive sparkle to your school or group this December with a Christmas assembly workshop, a singing workshop or a drama workshop. Choose singing, acting or a bit of both, led by a professional performer who has appeared in A Christmas Carol.</p>
 <div class="xmas-pics"><img src="images/christmas-carol-1.jpg" alt="A Christmas Carol on stage: a ghostly figure in a white lace wedding dress and veil with arms outstretched, in cold blue light, while a man in a waistcoat crouches on the stairs beside her" width="600" height="749"><img src="images/christmas-carol-2.jpg" alt="A Christmas Carol on stage: a family in Victorian clothes gathered around a small puppet of Tiny Tim, lit in blue and amber" width="600" height="749"></div><div class="xmas-grid">
 <div class="xmas-card"><h3>Christmas assembly singing</h3><p>A joyful session that gets the whole school singing festive favourites together, ready to perform at your assembly or Christmas event.</p></div>
 <div class="xmas-card"><h3>A Christmas Carol acting</h3><p>Young people explore extracts from Dickens’ story, working on voice, character and stagecraft to bring Scrooge’s world to life.</p></div>
@@ -286,7 +376,34 @@
 <p class="fnote">We’ll only use your details to reply to your enquiry.</p>
 <button class="btn" type="submit">Send enquiry</button>
 </form>
-</div></section><section><div class="wrap"><h2>Your questions</h2><details><summary>What workshops do you offer?</summary><p>Perform Like a Pro sessions, half-term singing days, Christmas assembly workshops and sessions for drama schools and youth groups.</p></details><details><summary>Are you DBS checked?</summary><p>Yes. Cerys is DBS checked and currently teaches at Elgar School of Music and The Elms School.</p></details><details><summary>How much do workshops cost?</summary><p>Prices depend on group size and length, so get in touch for a quote.</p></details><details><summary>Can you tailor a workshop to our group?</summary><p>Yes. Tell us the age group, your goals and how much time you have, and we’ll build it around you.</p></details></div></section><section class="cta"><div class="wrap"><h2>Ready to join in?</h2><a class="btn" href="contact">Get in touch</a></div></section></div>
+</div></section><section><div class="wrap wide">
+<div class="rd"><h2>Workshops for your school all year round</h2>
+<p class="lead">Once Christmas is over, our performing arts workshops can fit in with your English and drama curriculum, so a fun workshop enhances your pupils’ educational programme.</p></div>
+<div class="svcs three"><div class="svc"><h3>Singing assemblies</h3><p>Get your whole school or year group singing together. A joyful, high-energy singing assembly with warm-ups, a song to learn and a chance to perform.</p></div><div class="svc"><h3>Singing and drama workshops</h3><p>Singing and acting in one workshop. Pupils build vocal confidence, explore character and storytelling, and perform together.</p></div><div class="svc"><h3>Drama workshops</h3><p>Hands-on drama workshops for schools and youth groups, focusing on voice, movement, teamwork and confident performance.</p></div></div>
+<div class="rd"><h2>How our workshops support English and drama</h2>
+<p>Tell us what your class is studying and we’ll shape a singing, drama or combined workshop around it. Depending on your topic, sessions can focus on:</p>
+<ul class="chips"><li>Spoken language and confident speaking</li><li>Storytelling and characters</li><li>Performing scripts and set texts</li><li>Vocal projection and presentation</li><li>Teamwork and creativity</li></ul>
+<h2>How it works</h2>
+<ol class="steps"><li><strong>Tell us about your group.</strong> Age group, number of pupils, topic and how much time you have.</li><li><strong>We shape the session.</strong> We build a workshop around your goals and your curriculum.</li><li><strong>We come to you.</strong> We bring the energy to your school, drama school or youth group in Worcester and across the Midlands.</li></ol>
+<p style="text-align:center;margin-top:20px"><a class="btn" href="#wf-h">Request a quote</a></p></div>
+</div></section><section><div class="wrap"><div class="rd"><h2>Workshop prices</h2><div class="prices"><div class="price"><div><h3>Single session or assembly</h3><span>Up to 1 hour</span></div><b><small>from</small>£150</b></div><div class="price"><div><h3>Half day</h3><span>Up to 3 sessions</span></div><b>£325</b></div><div class="price"><div><h3>Full day</h3><span>Up to 5 sessions</span></div><b>£475</b></div><div class="price"><div><h3>Term series</h3><span>For example 5 weeks of regular visits</span></div><b><small>from</small>£130<small>per session</small></b></div></div><p>Travel within about 10 miles of Worcester is included, and we add mileage further afield. Workshops are for one class of up to 30 pupils, and whole-school assemblies are quoted separately.</p>
+<h2 class="form-h" id="wf-h">Request a quote</h2>
+<form class="cform" action="https://api.web3forms.com/submit" method="POST" aria-labelledby="wf-h">
+<input type="hidden" name="access_key" value="13ad9156-a33c-437a-8c49-a784aaea8050">
+<input type="hidden" name="subject" value="Workshop enquiry">
+<input type="hidden" name="from_name" value="Wildcard Voices website">
+<input type="hidden" name="redirect" value="https://wildcardvoices.co.uk/thanks">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
+<div class="field"><label for="wf-name">Your name</label><input id="wf-name" name="name" type="text" autocomplete="name" required></div>
+<div class="field"><label for="wf-email">Email</label><input id="wf-email" name="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="wf-org">School or group name</label><input id="wf-org" name="School or group" type="text" autocomplete="organization" required></div>
+<div class="field"><label for="wf-ages">Age group</label><input id="wf-ages" name="Age group" type="text" required></div>
+<div class="field"><label for="wf-pupils">Approximate number of pupils</label><input id="wf-pupils" name="Approximate number of pupils" type="number" min="1" inputmode="numeric" required></div>
+<div class="field"><label for="wf-date">Preferred date <span>(optional)</span></label><input id="wf-date" name="Preferred date" type="text"></div>
+<div class="field"><label for="wf-message">Anything else? <span>(optional)</span></label><textarea id="wf-message" name="message" rows="4"></textarea></div>
+<p class="fnote">We’ll only use your details to reply to your enquiry.</p>
+<button class="btn" type="submit">Send enquiry</button>
+</form></div></div></section><section><div class="wrap"><div class="rd"><h2>Frequently asked questions about school workshops</h2><details><summary>What workshops do you offer?</summary><p>Singing assemblies, singing and drama workshops, drama workshops, Perform Like a Pro sessions, half-term singing days, Christmas assembly workshops and sessions for drama schools and youth groups.</p></details><details><summary>Do you offer singing assemblies for schools?</summary><p>Yes. A singing assembly gets the whole school or a whole year group singing together, with warm-ups, a song to learn and a chance to perform. They work well for Christmas, school events and celebration days.</p></details><details><summary>Do you run drama workshops for schools?</summary><p>Yes. Drama workshops cover voice, movement, character and storytelling, and can be built around a text or topic your class is studying.</p></details><details><summary>Can workshops link to our English and drama curriculum?</summary><p>Yes. After Christmas, workshops can be shaped around what your pupils are learning in English and drama, such as storytelling, characters, spoken language and performing texts. Tell us the topic and we’ll build a fun session around it that adds to your educational programme.</p></details><details><summary>Which age groups do you work with?</summary><p>Primary and secondary pupils, drama school students and youth groups. Every session is adapted to the age, ability and confidence of the group.</p></details><details><summary>Do you travel to our school?</summary><p>Yes. We come to schools, drama schools and youth groups in Worcester, Worcestershire and across the Midlands.</p></details><details><summary>How long is a workshop?</summary><p>It depends on your timetable. It could be a short assembly slot, a single lesson or a longer session. Tell us how much time you have and we’ll shape it to fit.</p></details><details><summary>Are you DBS checked?</summary><p>Yes. Cerys is DBS checked and currently teaches at Elgar School of Music and The Elms School.</p></details><details><summary>How much do workshops cost?</summary><p>Single sessions and assemblies start from £150, half days are £325 and full days are £475, with a lower price per session for regular visits across a term. Travel within about 10 miles of Worcester is included. Get in touch for a quote for larger groups or further afield.</p></details></div></div></section><section><div class="wrap"><div class="xlink"><h2>Want to build your singing skills?</h2><p>Explore our 1-1 singing lessons with Cerys, in person across the Midlands or online.</p><a class="btn" href="lessons">Explore 1-1 lessons</a></div></div></section><section class="cta"><div class="wrap"><h2>Ready to join in?</h2><a class="btn" href="contact">Get in touch</a></div></section></div>
 </main>
 <svg class="leo" width="100%" height="34" aria-hidden="true"><rect width="100%" height="34" fill="url(#leopard)"/></svg>
 <footer>
