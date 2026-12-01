@@ -168,6 +168,7 @@ main section.testi h2{color:#FFB347;text-align:center}
 .fnote{margin:0;font-size:15px;color:var(--muted);text-align:center}
 .form-h{text-align:center;margin:44px 0 0}
 .form-h+.cform{margin-top:20px}
+.form-h{scroll-margin-top:90px}
 main section.xmas-sec .form-h{color:#F2C46B}
 .loc{background:#12283E;color:#fff;padding:44px 0;border-top:3px solid #000;border-bottom:3px solid #000}
 .loc h2{font-family:'Archivo Black',Impact,sans-serif;color:#FF8A2A;text-shadow:2px 2px 0 #000;text-align:center;margin:0 0 6px}
@@ -184,3 +185,22 @@ main section.xmas-sec .form-h{color:#F2C46B}
 .cp span{font-size:15px}
 .loc .note{font-size:14px;text-align:center;margin-top:16px;opacity:.9}
 .pbtn{font-size:15px!important;padding:8px 18px!important;white-space:nowrap}
+.top nav a.navcta{background:var(--orange);color:#1D1218;font-weight:800;font-size:19px;text-align:center;border:3px solid #000;border-radius:99px;padding:10px 26px;box-shadow:3px 3px 0 #000;margin-top:12px}
+.top nav a.navcta[aria-current="page"]{color:#1D1218;background:#FFB066}
+@media (min-width:760px){.top nav{align-items:center}.top nav a.navcta{margin-top:0;padding:8px 24px;border:3px solid #000}}
+.xlink{background:#EFE0BE;color:#1D1218;border:3px solid #000;border-radius:18px;box-shadow:5px 5px 0 #000;padding:22px;text-align:center;margin:30px 0 0}
+.xlink h2{margin:0 0 6px;color:#12283E}
+.xlink p{margin:0 0 14px}
+.wrap.wide{max-width:1100px}
+.rd{max-width:760px;margin:0 auto}
+.svcs{display:grid;gap:16px;grid-template-columns:minmax(0,1fr);margin:18px 0 30px}
+.svc{background:var(--card);border:3px solid var(--text);border-radius:16px;padding:18px 20px}
+.svc h3{margin:0 0 6px}
+.svc p{margin:0}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:900px){.svcs.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1100px){.wrap{max-width:1040px}.wrap.wide{max-width:1180px}body{font-size:19px}.rd{max-width:900px}.prices{grid-template-columns:repeat(2,minmax(0,1fr))}.pt{font-size:clamp(52px,5vw,76px)}.pic{max-width:760px}.rd h2{margin-top:36px}}
+.steps{padding-left:22px}
+.steps li{margin:8px 0}
+.price b{flex-shrink:0;text-align:right;white-space:nowrap}
+.price b small{display:block;font-size:13px;font-weight:400;line-height:1.2}
